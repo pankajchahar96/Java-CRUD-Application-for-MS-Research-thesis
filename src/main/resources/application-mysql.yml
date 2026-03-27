@@ -1,0 +1,22 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/benchmark
+    username: root
+    password: alpha
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database-platform: org.hibernate.dialect.MySQLDialect
+
+
+#  CREATE DATABASE benchmark;
+#  USE benchmark;
+#
+#  CREATE TABLE users (
+#  id BIGINT AUTO_INCREMENT PRIMARY KEY,
+#  name VARCHAR(100),
+#  email VARCHAR(150),
+#  address VARCHAR(255)
+#  );

@@ -1,0 +1,23 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/benchmark
+    username: postgres
+    password: alpha
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    show-sql: false
+
+
+
+#  CREATE DATABASE benchmark;
+
+#    CREATE TABLE users (
+#    id BIGSERIAL PRIMARY KEY,
+#    name VARCHAR(100),
+#    email VARCHAR(150),
+#    address VARCHAR(255)
+#    );
